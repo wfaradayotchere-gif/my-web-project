@@ -1,0 +1,36 @@
+html{
+    background-color: rgb(191, 159, 120);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #cbca93;
+    line-height: 1.4;
+    color: #2a1703;
+}
+head{
+    background-color: #101c32;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-bottom: 4px solid #d4af37;
+}
+
+header h1 {
+    color: #d4af37;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+p.info {
+    float: right;
+    width: 50%;
+}
+
+
