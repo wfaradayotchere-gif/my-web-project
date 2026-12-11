@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>help.valhallahotel.com</title>
+        <link rel="stylesheet" href="helpcss.css">
+    </head>
+<body>
+    <p>Welcome to Valhalla! Here you can find information about our hotel and services.From inquiries on room availability to dining options, room service, conference and event plannig, we are here to assist you every step of the way.</p>
+    <p>HOW MAY WE HELP YOU TODAY?</p>
+    <form action="/submit-form" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="room-number">Room Number:</label>
+        <input type="number" id="room-number" name="room-number" required>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="issue">Issue:</label>
+        <select id="issue" name="issue" required>
+            <option value="">Select an issue</option>
+            <option value="booking">Booking Inquiry</option>
+            <option value="check-in">Check-in/Check-out</option>
+            <option value="amenities">Amenities</option>
+            <option value="room-service">Room Service</option>
+            <option value="conference-and-events">Conference and Events</option>
+            <option value="other">Other</option>
+        </select><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+        
+        <input type="submit" value="Submit">
+
+        <p>Want to know more about our services? <a href="about.html">Click here</a>.</p>
+        
+</body>
+
+</html>
+<br>
+<a href="WEB.HTML">RETURN TO HOME PAGE</a>
