@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valhalla Hotel</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <header>
+        <h1>VALHALLA HOTEL</h1>
+        <p>Your Perfect Venue for Every Occasion</p>
+        <p class="intro"><strong>WELCOME TO VALHALLA</strong></p>
+        <img src="img/file_00000000878c81f4bde1a7b06bbbca79.png" alt="front view">
+        <br>
+        <img src="img/file_00000000de948210bbabc33ef0b67527.png" alt="picture of Valhalla Hotel">
+    </header>
+
+    <main>
+        <h2>A PLACE OF EMINENCE</h2>
+
+        <p><em>Our services are without doubt one of the best on the continent.</em></p>
+        <p>We provide a 24-hour service, giving you the best of hotel services you will find in West Africa.</p>
+
+        <p>Our services include but are not limited to:</p>
+        <ul>
+            <li><b>Event planning and conference</b></li>
+            <li><b>24-hour room service and minibar</b></li>
+            <li><b>On-site restaurant and bars</b></li>
+        </ul>
+        <img src="img/file_00000000865c81f4b65cc647bf3d52bd.png" alt="event planning image" width="500" height="250">
+
+        <p>We also have standard in-room amenities like <b>quality beds, free high-speed Wi-Fi, and TV with streaming options</b>.</p>
+        <p>In terms of fun and recreation, there is an amusement park for children, a zoo, and a botanical garden for those interested in nature. There is also a gym where you can keep fit and maintain a healthy body.</p>
+        <img src="img/file_00000000296881f4af04a476abae2b2f.png" alt="gymnasium" width="350" height="350">
+
+        <h2>Make reservations now</h2>
+
+        <table border="3">
+            <thead>
+                <tr>
+                    <th>OCCUPANCY</th>
+                    <th>COMFORT TIER</th>
+                    <th>PRICE/$</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="room">Single Room</td>
+                    <td>Standard/Superior</td>
+                    <td>4000/4500</td>
+                </tr>
+                <tr>
+                    <td class="room">Double Room</td>
+                    <td>Standard/Superior</td>
+                    <td>5000/5600</td>
+                </tr>
+                <tr>
+                    <td class="room">Twin</td>
+                    <td>Standard/Superior</td>
+                    <td>4600/4800</td>
+                </tr>
+                <tr>
+                    <td class="room">Family Room</td>
+                    <td>Standard</td>
+                    <td>6000</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <form id="reservationForm" action="https://formsubmit.co/wfaradayotchere@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="New Valhalla Hotel Reservation">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
+            <p class="name">
+                <label for="name">FULL NAME</label>
+                <input type="text" id="name" name="name" required>
+            </p>
+
+            <p class="mail">
+                <label for="email">EMAIL</label>
+                <input type="email" id="email" name="email" placeholder="you@gmail.com" required>
+            </p>
+
+            <p>
+                <label for="room">ROOM</label>
+                <select name="room" id="room" required>
+                    <option value="Single Standard">Single Standard</option>
+                    <option value="Single Superior">Single Superior</option>
+                    <option value="Double Standard">Double Standard</option>
+                    <option value="Double Superior">Double Superior</option>
+                    <option value="Twin Standard">Twin Standard</option>
+                    <option value="Twin Superior">Twin Superior</option>
+                    <option value="Family">Family</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="payment-method">PAYMENT METHOD</label>
+                <select name="payment_method" id="payment-method" required>
+                    <option value="Credit Card">Credit Card</option>
+                    <option value="Apple Pay">Apple Pay</option>
+                    <option value="PayPal">PayPal</option>
+                    <option value="Mobile Money">Mobile Money</option>
+                    <option value="Klarna">Klarna</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="location">LOCATION</label>
+                <select name="location" id="location" required>
+                    <option value="Takoradi, Anaji">TAKORADI, ANAJI</option>
+                    <option value="Tema, Com 3">TEMA COM 3</option>
+                    <option value="Kumasi, Atonsu">KUMASI, ATONSU</option>
+                </select>
+            </p>
+
+            <button type="submit">RESERVE</button>
+        </form>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p class="contact"><b>For More Info Contact:</b></p>
+        <p>(+233) 533349748</p>
+        <p>wfaradayotchere@gmail.com</p>
+        <p><a href="helpd-desk.html">HELP DESK</a></p>
+    </footer>
+
+    <script src="functions.js"></script>
+</body>
+</html>
